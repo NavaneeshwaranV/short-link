@@ -1,0 +1,6 @@
+{
+  "name": "SmartLink",
+  "description": "Full-stack URL shortener with analytics dashboard, custom aliases, QR codes, and link expiry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
